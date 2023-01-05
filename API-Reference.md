@@ -61,7 +61,7 @@ curl http://localhost:8080/people/3/addAccounts/9glenda
 
 ### getAccounts
 ```sh
-curl http://localhost:8080/getAccounts/9glenda
+curl http://localhost:8080/getAccounts/johndoe
 ```
 ```json
         {"GitHub":
