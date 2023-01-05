@@ -31,7 +31,7 @@ data.json is you main database.
     "accounts":
         {"GitHub":
             {"service":"GitHub",
-             "id":1234567890",
+             "id":"1234567890",
              "username":"johndoe",
              "url":"https://github.com/johndoe",
              "profilePicture":["really long base64 string"],
