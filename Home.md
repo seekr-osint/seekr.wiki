@@ -1,4 +1,4 @@
-### Welcome to the **SEEKR** - The multi-purpose OSINT tool!
+# Welcome to the **SEEKR** - The multi-purpose OSINT tool!
 
 This documentation is the main source of documentation for developers and analysts working with (or contributing to) SEEKR.
 
