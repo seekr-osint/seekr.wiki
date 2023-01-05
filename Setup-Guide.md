@@ -1,5 +1,5 @@
 # How to start using SEEKR
-***
+
 ## Requirements
 
 ## Download newest version
