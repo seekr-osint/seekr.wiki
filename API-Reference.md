@@ -64,22 +64,26 @@ curl http://localhost:8080/people/3/addAccounts/9glenda
 curl http://localhost:8080/getAccounts/9glenda
 ```
 ```json
-    {
-        "github": {
-            "service": "github",
-            "id": "",
-            "username": "9glenda",
-            "url": "",
-            "profilePicture": null,
-            "bio": null
-        },
-        "slideshare": {
-            "service": "slideshare",
-            "id": "",
-            "username": "9glenda",
-            "url": "",
-            "profilePicture": null,
-            "bio": null
+        {"GitHub":
+            {"service":"GitHub",
+             "id":"1234567890",
+             "username":"johndoe",
+             "url":"https://github.com/johndoe",
+             "profilePicture":["really long base64 string"],
+             "imgHash":[123],
+             "bio":["Hi! I am John Doe"],
+             "firstname":"",
+             "lastname":""},
+        "SlideShare":
+            {"service":"SlideShare",
+             "id":"",
+             "username":"johndoe",
+             "url":"https://slideshare.net/johndoe",
+             "profilePicture":["really long base64 string"],
+             "imgHash":[123],
+             "bio":null,
+             "firstname":"",
+             "lastname":""}
         }
-    }
+
 ```
