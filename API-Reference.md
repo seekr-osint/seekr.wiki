@@ -2,7 +2,7 @@
 
 data.json is you main database.
 
-## Overview
+## Structure
 
 ```json
 {"1":
@@ -50,4 +50,36 @@ data.json is you main database.
              "firstname":"",
              "lastname":""}},
     "notaccounts":null}}
+```
+
+## Curl Commands
+
+### addAccounts
+```sh
+curl http://localhost:8080/people/3/addAccounts/9glenda
+```
+
+### getAccounts
+```sh
+curl http://localhost:8080/getAccounts/9glenda
+```
+```json
+    {
+        "github": {
+            "service": "github",
+            "id": "",
+            "username": "9glenda",
+            "url": "",
+            "profilePicture": null,
+            "bio": null
+        },
+        "slideshare": {
+            "service": "slideshare",
+            "id": "",
+            "username": "9glenda",
+            "url": "",
+            "profilePicture": null,
+            "bio": null
+        }
+    }
 ```
