@@ -87,3 +87,14 @@ curl http://localhost:8080/getAccounts/johndoe
         }
 
 ```
+## add single account
+```
+curl http://localhost:8080/people/4/addAccount --include --header "Content-Type: application/json" --request "POST" --data '       {
+            "service": "slideshare",
+            "id": "",
+            "username": "9glenda",
+            "url": "",
+            "profilePicture": null,
+            "bio": null
+        }'
+```
