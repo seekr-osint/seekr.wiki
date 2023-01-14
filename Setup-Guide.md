@@ -4,7 +4,7 @@ Stuff added later
 
 ## Requirements
 
-Stuff added later
+* (Go)[https://go.dev/dl/]
 
 ## Download newest version
 
@@ -12,8 +12,12 @@ Stuff added later
 
 ## Start Webserver
 
-Stuff added later
-
+1. Navigate into the folder
+2. Run the following command
+```go
+go run main.go
+```
+3. Go to http://127.0.0.1:5050
 
 Now you are all set!<br>
 On the next pages you will see how to use SEEKR.
