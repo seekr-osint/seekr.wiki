@@ -4,7 +4,7 @@ Stuff added later
 
 ## Requirements
 
-* (Go)[https://go.dev/dl/]
+* [Go](https://go.dev/dl/)
 
 ## Download newest version
 
