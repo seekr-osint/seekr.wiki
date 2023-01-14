@@ -13,7 +13,10 @@ Stuff added later
 ## Start Webserver
 
 1. Navigate into the folder
-2. Run the following command
+2. Run the following commands
+```go
+go mod tidy
+```
 ```go
 go run main.go
 ```
