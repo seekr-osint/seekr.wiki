@@ -59,6 +59,11 @@ data.json is you main database.
 curl http://localhost:8080/people/3/addAccounts/9glenda
 ```
 
+# Only get accounts by ID
+```sh
+curl http://localhost:8080/people/3/accounts
+```
+
 ### getAccounts
 ```sh
 curl http://localhost:8080/getAccounts/johndoe
