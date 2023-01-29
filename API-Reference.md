@@ -119,3 +119,117 @@ curl -X 'POST' -d '{"1":{"pictures":null,"id":"1","maidenname":"","name":"hacker
 ```
 to post a data.json
 the old data.json will be overwritten. be careful blah blah blah
+## Email OSINT
+```sh
+curl http://localhost:8080/people --include --header "Content-Type: application/json"   --request "POST" --data '{"id": "3","name": "hacker3","age": 49, "email": [{"mail":"hacker@gmail.com"}]}'
+```
+```curl
+HTTP/1.1 201 Created
+Access-Control-Allow-Origin: *
+Content-Type: application/json; charset=utf-8
+Date: Sun, 29 Jan 2023 16:04:08 GMT
+Content-Length: 926
+```
+```json
+{
+    "id": "3",
+    "name": "hacker3",
+    "pictures": null,
+    "maidenname": "",
+    "age": 49,
+    "bday": "",
+    "address": "",
+    "phone": "",
+    "ssn": "",
+    "civilstatus": "",
+    "kids": "",
+    "hobbies": "",
+    "email": [
+        {
+            "mail": "hacker@gmail.com",
+            "value": 0,
+            "src": "",
+            "services": [
+                {
+                    "name": "Discord",
+                    "link": "",
+                    "username": ""
+                }
+            ],
+            "valid": true,
+            "gmail": true,
+            "validGmail": true
+        }
+    ],
+    "occupation": "",
+    "prevoccupation": "",
+    "education": "",
+    "military": "",
+    "religion": "",
+    "pets": "",
+    "club": "",
+    "legal": "",
+    "political": "",
+    "notes": "",
+    "relations": null,
+    "sources": null,
+    "accounts": null,
+    "tags": null,
+    "notaccounts": null
+}
+```
+```sh
+curl http://localhost:8080/people
+```
+```json
+{
+    "3": {
+        "id": "3",
+        "name": "hacker3",
+        "pictures": null,
+        "maidenname": "",
+        "age": 49,
+        "bday": "",
+        "address": "",
+        "phone": "",
+        "ssn": "",
+        "civilstatus": "",
+        "kids": "",
+        "hobbies": "",
+        "email": [
+            {
+                "mail": "hacker@gmail.com",
+                "value": 0,
+                "src": "",
+                "services": [
+                    {
+                        "name": "Discord",
+                        "link": "",
+                        "username": ""
+                    }
+                ],
+                "valid": true,
+                "gmail": true,
+                "validGmail": true
+            }
+        ],
+        "occupation": "",
+        "prevoccupation": "",
+        "education": "",
+        "military": "",
+        "religion": "",
+        "pets": "",
+        "club": "",
+        "legal": "",
+        "political": "",
+        "notes": "",
+        "relations": null,
+        "sources": null,
+        "accounts": null,
+        "tags": null,
+        "notaccounts": null
+    }
+}
+
+
+```
