@@ -1,18 +1,14 @@
 # Troubleshooting Guide
 
-# Introduction
-This contains all known issues and their fixes.
+## Introduction
+This guide lists all known issues and their solutions. If you're encountering errors or unexpected behavior, follow this guide. If it doesn't resolve the issue, create a new Issue and we'll assist you.
 
-If you are experiencing any errors or unexpected behavior, follow this guide.
-In case this doesnt help you, just create an Issue and we will try to help! 
+- **Always make sure that you are using the newest release of seekr!**
 
-### Constant self-reloading of the page
+## Issue: Constant Self-Reloading of the Page
 **Description:**
-
-- When for example saving, an  API call is made, which afterwards refreshes the page.
-- Using the live-server from something like the "Live Server" extension for VSCode, automatically refreshes after an API call, therfore infinitely refreshing the page in a loop
+- An API call is made, for example during saving, which triggers the page to refresh.
+- Using third-party live-server tools, such as the "Live Server" extension for VSCode, can cause an infinite loop of page refresh after an API call.
 
 **Solution:**
-
-- Use the official live-server of seekr (http://127.0.0.1:5050), instead of other third-party addons, etc.
-
+- Use the official live-server of Seekr (http://127.0.0.1:5050) instead of third-party tools.
