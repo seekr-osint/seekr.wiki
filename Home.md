@@ -3,7 +3,7 @@
 This documentation is the main source of documentation for developers and analysts working with (or contributing to) SEEKR.
 
 Please note that older versions of this tool are no longer maintained and might not work as expected.<br>
-Your data will in most cases be compatible to newer versions, so its recommended to do so!
+Your data will in most cases be compatible to newer versions, so its recommended to back up your data.json (easy exporting will be available in future versions)!
 
 ## Overview
 * Introduction
