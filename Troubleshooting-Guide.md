@@ -5,10 +5,9 @@ This guide lists all known issues and their solutions. If you're encountering er
 
 - **Always make sure that you are using the newest release of seekr!**
 
-## Issue: Constant Self-Reloading of the Page
+## Issue: Scroll bar looks different
 **Description:**
-- An API call is made, for example during saving, which triggers the page to refresh.
-- Using third-party live-server tools, such as the "Live Server" extension for VSCode, can cause an infinite loop of page refresh after an API call.
+- When using firefox all scroll-bars dont have any neomorphic css applied.
 
 **Solution:**
-- Use the official live-server of Seekr (http://127.0.0.1:5050) instead of third-party tools.
+- Use a chromium-based browser.
