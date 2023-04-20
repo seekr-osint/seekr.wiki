@@ -52,7 +52,7 @@ Features:
    - Education
    - Religion
    - Pets
-   - Club
+   - Clubs
    - Legal
    - Political
    - Additional notes section
