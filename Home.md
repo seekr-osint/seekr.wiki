@@ -8,7 +8,6 @@ Your data will in most cases be compatible to newer versions, so its recommended
 ## Overview
 * Introduction
 * Setup Guide
-* Features
 * API Reference
 * Troubleshooting Guide
 
