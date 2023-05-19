@@ -13,7 +13,7 @@ If you want to create a custom plugin yourself, use this guide.
 Make sure you have seekr-cli installed. It will be needed to bundle your plugin later.
 If you dont have it currently installed, follow these steps:
 
-1. 
+1. Noone knows how to do this, probably added later
 
 Now that seekr-cli is installed, we can continue.
 
