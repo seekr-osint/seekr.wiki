@@ -50,19 +50,19 @@ import (
 	"github.com/gin-gonic/gin"
 )
 
-func Entry() error { // This is ran when the plugin is loaded and this function has to exist
+func Main() error { // This is ran when the plugin is loaded and this function has to exist
 	return nil
 }
 
 // Everything below here is optional, meaning it does not have to exist
 
-func ConfigParser(apiConfig api.ApiConfig) (api.ApiConfig, error) {
+func PreParser(apiConfig api.ApiConfig) (api.ApiConfig, error) { // Ran before seekr modifies the config
 	fmt.Printf("running config parser\n")
 	apiConfig.Server.Port = uint16(8080)
 	return apiConfig, nil
 }
 
-func PostParseConfigParser(apiConfig api.ApiConfig) (api.ApiConfig, error) {
+func PostParser(apiConfig api.ApiConfig) (api.ApiConfig, error) { // Ran after seekr modifies the config
 	fmt.Printf("running post parse config parser\nadded /plug api call\n")
 	apiConfig.GinRouter.GET("/plug", func(c *gin.Context) {
 		c.String(http.StatusOK, "Hello, World!")
