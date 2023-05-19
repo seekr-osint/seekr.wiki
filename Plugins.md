@@ -71,7 +71,7 @@ func PostParseConfigParser(apiConfig api.ApiConfig) (api.ApiConfig, error) {
 }
 ```
 
-Use this command to bundle your plugin source code to a .so file:
+Use this command to bundle your plugin source code to a .bundle file:
 ```
 seekr-cli bundle
 ```
