@@ -5,12 +5,6 @@ This documentation is the main source of documentation for developers and analys
 Please note that older versions of this tool are no longer maintained and might not work as expected.<br>
 Your data will in most cases be lost to newer versions, so its recommended to back up your database (easy exporting will be available in future versions)!
 
-## Overview
-* Introduction
-* Setup Guide
-* API Reference
-* Troubleshooting Guide
-
 ## Questions or need help?
 1. Look through the Troubleshooting guide
 2. Create an issue or discussion
