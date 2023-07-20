@@ -6,9 +6,21 @@ If you run into any issues during the installation, read the troubleshooting pag
 ## Requirements
 
 * [Go](https://go.dev/dl/)
+* [TypeScript](https://www.typescriptlang.org/download)
 
 ### Windows
 Download and run the latest executable file [here](https://github.com/seekr-osint/seekr/releases/latest).
+
+### Windows (unstable)
+Make sure to install TypeScript and Go.
+To install seekr on windows simply run:
+```sh
+git clone https://github.com/seekr-osint/seekr
+cd seekr
+go generate ./...
+tsc --project web
+go run main.go
+```
 
 ### Docker
 ```sh
@@ -24,6 +36,8 @@ To install seekr on linux simply run:
 ```sh
 git clone https://github.com/seekr-osint/seekr
 cd seekr
+go generate ./...
+tsc --project web
 go run main.go
 ```
 
