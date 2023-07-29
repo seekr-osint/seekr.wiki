@@ -22,3 +22,28 @@ browser = true
 ```
 
 You can change these values accordingly.
+
+## Config flags
+When you are running the file through ```go run main.go```, you can use optional flags.<br>
+This is for options that are not yet available through the UI, or maybe you just want to run once.
+
+### Auto-open the website on webserver start-up
+```shell
+go run main.go -browser=true/false
+```
+### Force port, regardless if its already in use
+```shell
+go run main.go -forcePort
+```
+### Change IP to server webserver / API on (default -> localhost)
+```shell
+go run main.go -ip=ipAdress
+```
+### Toggle Discord-Rich-Presence (default -> true)
+```shell
+go run main.go -discord=true/false
+```
+### Change database folder name (default -> "data")
+```shell
+go run main.go -db folderName
+```
